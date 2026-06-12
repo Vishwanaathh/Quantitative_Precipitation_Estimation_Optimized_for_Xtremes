@@ -1,0 +1,14 @@
+2026-06-11 16:56:17 | INFO     | ConvLSTMQPE Training started.
+2026-06-11 16:56:17 | INFO     | Config: {'data_dir': WindowsPath('//nasstore2.engr.colostate.edu/other/C838583159/home/QPE_CNN_KAN_LIGHTGBM/data/dataset/processed_T4'), 'output_dir': WindowsPath('//nasstore2.engr.colostate.edu/other/C838583159/home/QPE_CNN_KAN_LIGHTGBM/models/convlstm_qpe'), 'epochs': 200, 'batch_size': 512, 'lr': 0.001, 'patience': 20, 'hidden_dim': 64, 'seed': 42}
+2026-06-11 16:56:17 | INFO     | Device: cpu
+2026-06-11 16:56:17 | INFO     | Loading dataset from \\nasstore2.engr.colostate.edu\other\C838583159\home\QPE_CNN_KAN_LIGHTGBM\data\dataset\processed_T4
+2026-06-11 16:56:17 | INFO     | Train: (19205, 4, 9, 9)  y=[1.00, 209.88] mm/h
+2026-06-11 16:56:17 | INFO     | Val  : (4515, 4, 9, 9)
+2026-06-11 16:56:17 | INFO     | ConvLSTM will reshape (N,4,9,9) -> (N,4,1,9,9) internally
+2026-06-11 16:56:17 | INFO     | ConvLSTMQPE parameters: 447329
+2026-06-11 16:56:17 | INFO     | hidden_dim=64  num_layers=2  kernel=3x3  seq_len=4 (channels)
+2026-06-11 16:56:19 | INFO     | Optimiser: Adam  lr=0.0010  OneCycleLR
+2026-06-11 16:56:19 | INFO     | Loss     : MSELoss on log1p(R)  (paper: MSE)
+2026-06-11 16:56:19 | INFO     | ======================================================================
+2026-06-11 16:56:19 | INFO     | Starting training  max_epochs=200  patience=20
+2026-06-11 16:56:19 | INFO     | ======================================================================
